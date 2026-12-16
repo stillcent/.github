@@ -20,10 +20,10 @@
   <text x="318" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="1.6" fill="#68635B">ON-DEVICE SLM INFERENCE  ·  ZERO CLOUD  ·  ANDROID &amp; iOS</text>
 
   <!-- Title -->
-  <text x="300" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.2" fill="#121315">Pocket Financer</text>
+  <text x="300" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.2" fill="#121315">StillCent</text>
 
   <!-- Subtitle -->
-  <text x="302" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#68635B">Private financial ledger powered by local small language models and deterministic verification.</text>
+  <text x="302" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#68635B">On-device money tracking. No logging. No cloud. Every cent.</text>
 
   <!-- Spec pills -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">
